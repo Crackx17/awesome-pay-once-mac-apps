@@ -50,6 +50,7 @@ Tired of apps draining your wallet every month? These Mac apps respect your purc
 
 ## Productivity
 
+- [LocArk](https://locark.com/pricing/) - Local workspace with Pro kanban and mind-map creation (permanently free notes/passwords/Inbox; optional US$4.90/year plan), Pro Lifetime US$24.90
 - [Things 3](https://culturedcode.com/things/) - Award-winning task manager with natural language input, headings, and project organization. $49.99
 
 ## Utilities
