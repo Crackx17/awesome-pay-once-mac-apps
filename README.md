@@ -46,6 +46,7 @@ Tired of apps draining your wallet every month? These Mac apps respect your purc
 ## Design
 
 - [Acorn 8](https://flyingmeat.com/acorn/) - Full-featured image editor with layers, filters, vectors, and non-destructive editing. $29.99
+- [CamSwitch](https://camswitch.app/) - Multicamera recording, screen capture, live production, and video editing on Mac. $69 (launch price)
 - [Pixelmator Pro](https://www.pixelmator.com/pro/) - Professional image editor with ML-powered tools, RAW support, and design templates. $49.99
 
 ## Productivity
