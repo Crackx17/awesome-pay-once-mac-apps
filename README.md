@@ -34,6 +34,7 @@ Tired of apps draining your wallet every month? These Mac apps respect your purc
 - [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagrams, QuickLook extension, and syntax highlighting for all major languages. $19.99
 - [Nova](https://nova.app/) - Native Mac code editor by Panic with built-in terminal, Git, and remote publishing. $99
 - [Proxyman](https://proxyman.com/) - Native macOS HTTP debugging proxy with SSL proxying, request breakpoints, and scripting. $89
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Sublime Text](https://www.sublimehq.com/) - Lightning-fast code editor with Goto Anything, multiple selections, and a powerful plugin ecosystem. $99
 - [TablePlus](https://tableplus.com/) - Modern database client for MySQL, PostgreSQL, SQLite, Redis, and more with a clean native UI. $99
 - [Transmit 5](https://panic.com/transmit/) - File transfer app supporting SFTP, S3, Backblaze B2, and more with a native Finder-like interface. $45
