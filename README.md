@@ -58,6 +58,7 @@ Tired of apps draining your wallet every month? These Mac apps respect your purc
 - [Bartender](https://www.macbartender.com/) - Organize and hide menu bar icons with search, triggers, and customizable layouts. $15
 - [BetterTouchTool](https://folivora.ai/) - Customize trackpad gestures, keyboard shortcuts, Touch Bar, and window snapping. $24
 - [DaisyDisk](https://daisydiskapp.com/) - Visualize disk space usage with an interactive sunburst map and free up storage fast. $11.99
+- [Dual App Master](https://www.ipctools.com/en/weclone.html) - Named instances of compatible chat apps for separate accounts. Pro lifetime $14.99
 - [iStat Menus](https://bjango.com/mac/istatmenus/) - System monitor in your menu bar — CPU, memory, disk, network, battery, and weather. $11.99
 - [Keyboard Maestro](https://www.keyboardmaestro.com/) - Powerful Mac automation with macros, triggers, and scripting for repetitive tasks. $36
 - [PopClip](https://www.popclip.app/) - Instant text actions on select — copy, paste, search, translate, format, and 200+ extensions. $19
